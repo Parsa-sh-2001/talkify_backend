@@ -1,7 +1,0 @@
-OWNER:parsa_sh
-ranks:DEFAULT
-OWNER:OWNER
-CHANNEL:general:CHAT:nil
-CATEGORY:test
-INVITE:talkify
-USER:parsa_sh
